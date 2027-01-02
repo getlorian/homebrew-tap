@@ -1,6 +1,6 @@
 cask "gigabelly" do
-  version "0.14.1"
-  sha256 "2810c1e1eb52b9e303d67dc1d5fa99648e78ef3ece87d4eed7d661fab343ecaa"
+  version "0.15.0"
+  sha256 "79c1de66522aadfebf65250dc40629f7ee822607ae86a4c17ad7e25614828b4f"
 
   url "https://github.com/getlorian/gigabelly/releases/download/v#{version}/GigaBelly_#{version}_universal.dmg"
   name "GigaBelly"
